@@ -10,7 +10,7 @@
               "itemIdx" : 1,
               "name" : "aaa"
             }
-           ],
+           ,
             {
              "itemIdx" : 2,
              "name" : "bbb"
