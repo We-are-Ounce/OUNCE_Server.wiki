@@ -11,7 +11,7 @@
 * [POST 프로필 등록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)
 * [GET 프로필 조회](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 * [GET 팔로잉, 팔로워 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9E%89,-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EB%AA%A9%EB%A1%9D)
-* [DELETE 팔로우 취소]()
+* [DELETE 팔로우 취소](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
 * [PUT 프로필 수정](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 * [GET 프로필 전환](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%84%ED%99%98)
 * [POST 프로필 추가](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%B6%94%EA%B0%80)
