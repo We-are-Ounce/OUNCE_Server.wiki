@@ -23,8 +23,8 @@
 * [POST 유저검색](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80%EA%B2%80%EC%83%89)
 * [POST 제품, 제조사검색](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%A0%9C%ED%92%88,-%EC%A0%9C%EC%A1%B0%EC%82%AC%EB%AA%85-%EA%B2%80%EC%83%89)
 * [POST 제품 리뷰전체보기](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%A0%9C%ED%92%88-%EB%A6%AC%EB%B7%B0%EC%A0%84%EC%B2%B4%EB%B3%B4%EA%B8%B0)
-* [GET 검색 후 평균 총점 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EA%B2%80%EC%83%89-%ED%9B%84-%ED%8F%89%EA%B7%A0-%EC%B4%9D%EC%A0%90-%EC%A0%95%EB%A0%AC)
-* [GET 검색 후 평균 기호성 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EA%B2%80%EC%83%89-%ED%9B%84-%ED%8F%89%EA%B7%A0-%EA%B8%B0%ED%98%B8%EC%84%B1-%EC%A0%95%EB%A0%AC)
+* [POST 검색 후 평균 총점 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EA%B2%80%EC%83%89-%ED%9B%84-%ED%8F%89%EA%B7%A0-%EC%B4%9D%EC%A0%90-%EC%A0%95%EB%A0%AC)
+* [POST 검색 후 평균 기호성 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EA%B2%80%EC%83%89-%ED%9B%84-%ED%8F%89%EA%B7%A0-%EA%B8%B0%ED%98%B8%EC%84%B1-%EC%A0%95%EB%A0%AC)
 
 ### ✔리뷰
 * [POST 리뷰 쓰기](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0%EB%93%B1%EB%A1%9D)
