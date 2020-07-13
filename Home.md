@@ -10,7 +10,7 @@
 
 ### ✔프로필
 * [POST 프로필 등록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)
-* [POST 프로필 개수제한](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%9C%EC%88%98%EC%A0%9C%ED%95%9C)
+* [POST 프로필 등록 개수제한](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%9C%EC%88%98%EC%A0%9C%ED%95%9C)
 * [GET 프로필 조회](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 * [GET 팔로잉 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9E%89-%EB%AA%A9%EB%A1%9D)
 * [GET 팔로우 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9B%8C-%EB%AA%A9%EB%A1%9D)
