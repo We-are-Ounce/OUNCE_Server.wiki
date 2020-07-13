@@ -41,5 +41,4 @@
 * [GET 캣푸드 리뷰 상세보기](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
 ### ✔추천
-* [GET 추천 고양이 리스트](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%B6%94%EC%B2%9C-%EA%B3%A0%EC%96%91%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-* [GET 유사도 제공](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%9C%A0%EC%82%AC%EB%8F%84-%EC%A0%9C%EA%B3%B5)
+* [POST 추천 고양이 리스트 및 유사도 제공](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%B6%94%EC%B2%9C-%EA%B3%A0%EC%96%91%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
