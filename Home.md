@@ -55,7 +55,7 @@
 * [GET 캣푸드 리뷰 목록 기호도 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EA%B8%B0%ED%98%B8%EB%8F%84-%EC%A0%95%EB%A0%AC)
 * [GET 캣푸드 리뷰 목록 시간순 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EC%8B%9C%EA%B0%84-%EC%A0%95%EB%A0%AC)
 
-### ✔필터링
+### ✔리뷰 필터링
 
 * [GET 캣푸드 리뷰 목록 제조사 필터링](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EC%A0%9C%EC%A1%B0%EC%82%AC-%ED%95%84%ED%84%B0%EB%A7%81)
 * [POST 캣푸드 리뷰 목록 선택 필터링](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EC%84%A0%ED%83%9D-%ED%95%84%ED%84%B0%EB%A7%81)
