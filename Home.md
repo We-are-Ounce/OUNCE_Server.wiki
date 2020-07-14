@@ -8,15 +8,15 @@
 * [POST 중복체크](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%95%84%EC%9D%B4%EB%94%94-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC)
 
 
-### ✔프로필
+### ✔나의 프로필
 * [POST 프로필 등록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)
+* [PUT 프로필 수정](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 * [POST 프로필 등록 개수제한](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%9C%EC%88%98%EC%A0%9C%ED%95%9C)
 * [GET 프로필 조회](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 * [POST 팔로우 신청](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0%EC%8B%A0%EC%B2%AD)
 * [GET 팔로잉 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9E%89-%EB%AA%A9%EB%A1%9D)
 * [GET 팔로워 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9B%8C-%EB%AA%A9%EB%A1%9D)
 * [DELETE 팔로우 취소](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
-* [PUT 프로필 수정](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 * [GET 프로필 전환](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%84%ED%99%98)
 * [GET 다른 고양이 프로필 조회](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 
