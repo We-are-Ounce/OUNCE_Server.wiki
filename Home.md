@@ -46,7 +46,7 @@
 * [GET 내 계정 캣푸드 홈화면 리뷰 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EB%82%B4-%EA%B3%84%EC%A0%95-%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%AA%A9%EB%A1%9D)
 * [GET 다른 고양이 홈화면 캣푸드 리뷰 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EB%AA%A9%EB%A1%9D)
 
-### ✔정렬
+### ✔홈화면 리뷰 정렬
 
 * [GET 캣푸드 리뷰 목록 총점 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EC%B4%9D%EC%A0%90-%EC%A0%95%EB%A0%AC)
 * [GET 캣푸드 리뷰 목록 기호도 정렬](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EC%BA%A3%ED%91%B8%EB%93%9C-%EB%AA%A9%EB%A1%9D-%EA%B8%B0%ED%98%B8%EB%8F%84-%EC%A0%95%EB%A0%AC)
