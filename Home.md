@@ -21,11 +21,11 @@
 
 * [[GET] 팔로잉 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9E%89-%EB%AA%A9%EB%A1%9D)
 * [[GET] 팔로워 목록](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9B%8C-%EB%AA%A9%EB%A1%9D)
+* [[POST] 다른 프로필에게 팔로우 신청](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0%EC%8B%A0%EC%B2%AD)
 * [[DELETE] 팔로우 취소](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
 
 ### ✔다른사람 프로필
 
-* [[POST] 다른 프로필에게 팔로우 신청](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%ED%8C%94%EB%A1%9C%EC%9A%B0%EC%8B%A0%EC%B2%AD)
 * [[GET] 다른 고양이 프로필 조회](https://github.com/We-are-Ounce/OUNCE_Server/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
 
 ### ✔검색
